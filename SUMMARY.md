@@ -71,6 +71,7 @@
   * [Calltouch](capabilities/peredacha-parametrov-analitiki/calltouch.md)
   * [Передача параметров аналитики без использования виджета](capabilities/peredacha-parametrov-analitiki/peredacha-parametrov-analitiki-bez-ispolzovaniya-vidzheta.md)
 * [Шорткоды](capabilities/shortkody.md)
+* [Импорт переписки за время отключения WhatsApp](capabilities/import-perepiski-za-vremya-otklyucheniya-whatsapp.md)
 
 ## Роботы и активити
 
