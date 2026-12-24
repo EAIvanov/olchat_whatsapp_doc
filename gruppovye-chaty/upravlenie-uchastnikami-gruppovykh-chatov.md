@@ -25,7 +25,7 @@
 1. Откройте приложение Олчат WhatsApp и перейдите к управлению групповыми чатами.
 2.  Выберите действие, которое хотите выполнить.<br>
 
-    <figure><img src="../.gitbook/assets/image (1191).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (1145).png" alt=""><figcaption></figcaption></figure>
 3. Выберите нужную группу из списка подключённых групп.
 4. Выберите контакт, с которым необходимо выполнить действие.
 5.  Нажмите **ВЫПОЛНИТЬ**.<br>
