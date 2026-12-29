@@ -68,7 +68,7 @@ response = requests.post(webhook_url, json=payload)
 
 ## Отправка файла
 
-<mark style="color:blue;">`GET`</mark>` ``https://olchat.infocom.io/rest/webhook/wa/{{token}}/v2/messages.file.send/`
+<mark style="color:blue;">`GET`</mark> `https://olchat.infocom.io/rest/webhook/wa/{{token}}/v2/messages.file.send/`
 
 Позволяет отправить файл на указанный номер телефона в WhatsApp. В качестве файла указывается прямая ссылка на файл. Подробнее в статье [#sozdanie-pryamoi-ssylki-na-fail](../roboty-i-aktiviti/sozdanie-pryamoi-ssylki-na-fail.md#sozdanie-pryamoi-ssylki-na-fail "mention").
 
@@ -91,7 +91,7 @@ response = requests.post(webhook_url, json=payload)
 
 ## Проверка аккаунта на номере
 
-<mark style="color:blue;">`GET`</mark>` ``https://olchat.infocom.io/rest/webhook/wa/{{token}}/v2/phone.check/`
+<mark style="color:blue;">`GET`</mark> `https://olchat.infocom.io/rest/webhook/wa/{{token}}/v2/phone.check/`
 
 Позволяет проверить наличие на номере аккаунта WhatsApp.
 
